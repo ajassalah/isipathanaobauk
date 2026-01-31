@@ -9,7 +9,7 @@ export default function Home() {
 
   const heroSlides = [
     {
-      title: "Isipathana College Old Boys' Association",
+      title: "Isipathana College Old Boys' Association UK",
       subtitle: "Strive with Determination",
       description:
         "Building a legacy of excellence through 62 years of dedicated service to education and community development",
@@ -176,8 +176,8 @@ export default function Home() {
   ];
 
   const stats = [
-    { number: "62", label: "Years of Excellence", suffix: "+" },
-    { number: "5000", label: "Active Members", suffix: "+" },
+    { number: "34", label: "Years of Excellence", suffix: "+" },
+    { number: "1000", label: "Active Members", suffix: "+" },
     { number: "150", label: "Projects Completed", suffix: "+" },
     { number: "50", label: "Affiliated Groups", suffix: "+" },
   ];
@@ -208,7 +208,7 @@ export default function Home() {
                   <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-[#094a24] leading-tight tracking-tighter uppercase italic text-center mb-6 drop-shadow-sm">
                     {slide.title}
                   </h1>
-                  <p className="text-lg md:text-xl text-[#094a24] font-bold leading-relaxed text-center drop-shadow-sm">
+                  <p className="text-lg md:text-xl text-black font-bold leading-relaxed text-center drop-shadow-sm">
                     {slide.description}
                   </p>
                 </div>
@@ -246,14 +246,14 @@ export default function Home() {
               <div className="divider mb-6"></div>
               <p className="text-lg text-gray-700 leading-relaxed mb-6">
                
-The Old Boys Association (OBA) of Isipathana College, established in 1964, 
+The Old Boys Association (OBA) of Isipathana College, established in 1992, 
 plays a crucial role in the school's growth and development. Through fundraising, 
 the OBA supports infrastructure projects, scholarships, and extracurricular activities. 
 It has funded new buildings, renovations, and sports amenities. 
 The OBA also provides mentorship, networking, and cultural promotion, significantly 
 enhancing the educational experience and development of the college. Its dedication and efforts are vital in 
 shaping the future of Isipathana College and its students.The Old Boys Association (OBA) of Isipathana College,
- established in 1964, plays a crucial role in the school's growth and development. 
+ established in 1992, plays a crucial role in the school's growth and development. 
  Through fundraising, the OBA supports infrastructure projects, scholarships, and extracurricular activities. 
  It has funded new buildings, renovations, and sports amenities. The OBA also provides mentorship, networking, and cultural promotion, significantly 
  enhancing the educational experience and development of the college. Its dedication and efforts are vital in 
@@ -288,7 +288,7 @@ shaping the future of Isipathana College and its students.The Old Boys Associati
                   />
                 </div>
                 <div className="p-12 text-white bg-gradient-to-br from-[var(--primary-blue)] to-[var(--primary-blue-dark)] flex flex-col items-center text-center">
-                  <div className="text-7xl font-bold mb-3">62</div>
+                  <div className="text-7xl font-bold mb-3">34</div>
                   <div className="text-2xl font-semibold mb-2">
                     Years of Excellence
                   </div>

@@ -19,7 +19,7 @@ export default function HistoryPage() {
             <h2 className="text-3xl font-bold mb-8 text-[var(--primary-blue)]">History of the OBA</h2>
             <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed shadow-sm p-8 bg-gray-50 rounded-2xl border border-gray-100">
               <p>
-                The Old Boys Association (OBA) of Isipathana College, established in 1964, serves as the official alumni organization for the school's past students. Since its inception, the association has played a significant role in fostering the growth and development of the college. 
+                The Old Boys Association (OBA) of Isipathana College, established in 1992, serves as the official alumni organization for the school's past students. Since its inception, the association has played a significant role in fostering the growth and development of the college. 
               </p>
               <p>
                 The OBA often engages in fundraising activities to generate financial resources that are directed towards various development projects within the school. This financial support can cover a wide range of needs, including infrastructure development, scholarships for students, and funding for extracurricular activities.

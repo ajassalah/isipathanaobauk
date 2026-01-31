@@ -14,10 +14,10 @@ export default function NewsPage() {
       isFeatured: true
     },
     {
-      title: 'AGM 2024/2025 - Nominations Open',
+      title: 'AGM 2026 - Nominations Open',
       date: 'January 15, 2026',
       category: 'Announcement',
-      excerpt: 'Nominations are now open for the Executive Committee positions for the year 2024/2025. Download the nomination forms from our Downloads section.',
+      excerpt: 'Nominations are now open for the Executive Committee positions for the year 2026. Download the nomination forms from our Downloads section.',
       icon: '📢',
       link: '/agm'
     },
@@ -39,7 +39,7 @@ export default function NewsPage() {
 
   const upcomingEvents = [
     {
-      title: 'Annual General Meeting 2024/2025',
+      title: 'Annual General Meeting 2026',
       date: 'TBA',
       time: 'TBA',
       venue: 'College Main Hall',

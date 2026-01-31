@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function PastCommitteesPage() {
   const decades = [
@@ -15,13 +16,7 @@ export default function PastCommitteesPage() {
       icon: "🌍"
     },
     {
-      period: "1990 - 2000",
-      description: "Transformative years for the school's academic support systems. The OBA established the primary scholarship fund which still assists hundreds of students annually.",
-      notableLeaders: ["Dr. Chithraka Wikramarachchi (Past Advisor)", "Mr. Sunil Perera (Past President)"],
-      icon: "🎓"
-    },
-    {
-      period: "1964 - 1990",
+      period: "1992 - 2000",
       description: "The foundational years. Visionary leaders established the core values of the association and secured the school's heritage as one of the premier educational institutions in Colombo.",
       notableLeaders: ["Founding Committee Members", "Early Presidents & Patrons"],
       icon: "🏛️"
@@ -46,7 +41,7 @@ export default function PastCommitteesPage() {
           <div className="max-w-4xl mx-auto">
             <h1 className="text-5xl md:text-8xl font-black mb-6 tracking-tighter uppercase italic">Legacy of Service</h1>
             <p className="text-xl md:text-2xl text-gray-300 font-medium tracking-wide">
-              HONORING SIX DECADES OF VOLUNTARY LEADERSHIP AND DEDICATION
+              HONORING THREE DECADES OF VOLUNTARY LEADERSHIP AND DEDICATION
             </p>
           </div>
         </div>
@@ -62,11 +57,11 @@ export default function PastCommitteesPage() {
               <h2 className="text-4xl font-black text-[var(--primary-blue)] mb-8 uppercase tracking-tighter">Our Executive Heritage</h2>
               <div className="w-20 h-2 bg-[var(--accent-gold)] mb-8"></div>
               <p className="text-xl text-gray-500 font-bold leading-relaxed mb-8">
-                Since 1964, the Isipathana College OBA has been driven by the selfless contributions of our alumni. Every building, every trophy, and every scholarship is a testament to the leadership that came before us.
+                Since 1992, the Isipathana College OBA has been driven by the selfless contributions of our alumni. Every building, every trophy, and every scholarship is a testament to the leadership that came before us.
               </p>
               <div className="p-8 bg-white rounded-3xl border border-[var(--gray-200)] shadow-sm">
                  <p className="text-gray-400 font-black text-xs uppercase tracking-widest mb-2">Total Service Years</p>
-                 <p className="text-5xl font-black text-[var(--primary-blue)]">60<span className="text-[var(--accent-gold)] tracking-tight">+</span></p>
+                 <p className="text-5xl font-black text-[var(--primary-blue)]">34<span className="text-[var(--accent-gold)] tracking-tight">+</span></p>
                  <p className="text-sm font-bold text-gray-500 mt-2">Years of Continuous Operation</p>
               </div>
             </div>
@@ -121,7 +116,7 @@ export default function PastCommitteesPage() {
               <div className="relative z-10 max-w-4xl mx-auto">
                  <h3 className="text-4xl md:text-5xl font-black mb-8 italic">"To live in hearts we leave behind is not to die."</h3>
                  <p className="text-xl text-gray-300 font-medium max-w-2xl mx-auto mb-12">
-                   We are currently archiving the full list of committee members from 1964 to 2024. If you possess historical records, meeting minutes, or photographs, please assist our archiving committee.
+                   We are currently archiving the full list of committee members from 1992 to 2026. If you possess historical records, meeting minutes, or photographs, please assist our archiving committee.
                  </p>
                  <div className="flex flex-wrap justify-center gap-6">
                     <a href="mailto:archives@isipathanaoba.lk" className="px-10 py-5 bg-[var(--accent-gold)] text-[var(--primary-blue)] font-black rounded-3xl hover:bg-white transition-all shadow-xl">

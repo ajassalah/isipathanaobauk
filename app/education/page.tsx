@@ -27,7 +27,7 @@ export default function EducationPage() {
   ];
 
   const milestones = [
-    { year: "1964", event: "OBA Education fund established" },
+    { year: "1992", event: "OBA Education fund established" },
     { year: "1998", event: "First major laboratory donation" },
     { year: "2015", event: "Digital Classroom pilot launched" },
     { year: "2024", event: "Advanced Science Complex completion" }

@@ -30,14 +30,14 @@ export default function Footer() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-[var(--accent-gold)] tracking-tight">
-                    Old Boys' Association
+                    Old Boys' Association UK
                   </h3>
                 </div>
               </div>
             </div>
             <br />
             <p className="text-gray-400 leading-relaxed mb-8 max-w-sm text-sm">
-              Established in 1964, the OBA plays a crucial role in the school's
+              Established in 1992, the OBA plays a crucial role in the school's
               growth through mentorship, fundraising, and global community
               support.
             </p>
@@ -283,7 +283,7 @@ export default function Footer() {
           <br />
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <p className="text-xs text-gray-500">
-              © {currentYear} Isipathana College Old Boys' Association. All
+              © {currentYear} Isipathana College Old Boys' Association UK. All
               rights reserved.
             </p>
             <div className="flex gap-6">

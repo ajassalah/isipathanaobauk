@@ -54,7 +54,7 @@ export default function ContactPage() {
                 <h3 className="text-2xl font-black text-[var(--primary-blue)] mb-4">{method.title}</h3>
                 <div className="space-y-2">
                   {method.details.map((line, i) => (
-                    <p key={i} className="text-gray-500 font-bold">{line}</p>
+                    <p key={i} className="text-gray-500 font-bold break-words">{line}</p>
                   ))}
                 </div>
               </div>
@@ -69,7 +69,7 @@ export default function ContactPage() {
             <div className="max-w-6xl mx-auto flex flex-col lg:flex-row bg-white rounded-[4rem] shadow-2xl overflow-hidden border border-[var(--gray-200)]">
                
                {/* Contact Form */}
-               <div className="lg:w-3/5 p-12 md:p-20">
+               <div className="lg:w-3/5 p-10 md:p-16">
                   <h2 className="text-4xl font-black text-[var(--primary-blue)] mb-2 uppercase tracking-tight">Send a Message</h2>
                   <p className="text-gray-500 font-bold mb-12">Submit your inquiry and our team will get back to you within 48 hours.</p>
                   
@@ -104,7 +104,7 @@ export default function ContactPage() {
                </div>
 
                {/* Office Highlight */}
-               <div className="lg:w-2/5 bg-[var(--primary-blue)] p-12 md:p-20 text-white relative">
+               <div className="lg:w-2/5 bg-[var(--primary-blue)] p-10 md:p-16 text-white relative">
                   <div className="absolute inset-0 opacity-10 pointer-events-none">
                      <Image src="/stone.jpg" alt="Background" fill className="object-cover" />
                   </div>

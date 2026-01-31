@@ -3,9 +3,9 @@ import Link from 'next/link';
 
 export default function AnnualReportsPage() {
   const reports = [
-    { year: "2023/2024", title: "Annual General Report", size: "2.4 MB", type: "PDF" },
-    { year: "2022/2023", title: "Annual General Report", size: "3.1 MB", type: "PDF" },
-    { year: "2021/2022", title: "Annual General Report", size: "2.8 MB", type: "PDF" },
+    { year: "2026", title: "Annual General Report (Notice)", size: "0.1 MB", type: "IMAGE", link: "/WhatsApp%20Image%202026-01-31%20at%2011.37.25%20PM.jpeg" },
+    { year: "2023/2024", title: "Annual General Report", size: "2.4 MB", type: "PDF", link: "#" },
+    { year: "2022/2023", title: "Annual General Report", size: "3.1 MB", type: "PDF", link: "#" },
   ];
 
   return (
@@ -58,12 +58,15 @@ export default function AnnualReportsPage() {
                     <p className="text-gray-600 mb-0 font-medium">{report.title}</p>
                     <p className="text-gray-400 text-sm italic">File Size: {report.size}</p>
                   </div>
-                  <button className="flex items-center gap-2 px-8 py-3 bg-[var(--primary-blue)] text-white rounded-xl font-bold hover:bg-[var(--primary-blue-dark)] transition-all shadow-lg group-hover:scale-105">
+                  <Link 
+                    href={report.link}
+                    className="flex items-center gap-2 px-8 py-3 bg-[var(--primary-blue)] text-white rounded-xl font-bold hover:bg-[var(--primary-blue-dark)] transition-all shadow-lg group-hover:scale-105"
+                  >
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                     </svg>
-                    DOWNLOAD
-                  </button>
+                    {report.type === "IMAGE" ? "VIEW" : "DOWNLOAD"}
+                  </Link>
                 </div>
               ))}
             </div>

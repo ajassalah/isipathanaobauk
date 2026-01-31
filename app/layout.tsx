@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Isipathana College Old Boys' Association",
-  description: "The Old Boys Association (OBA) of Isipathana College, established in 1964, plays a crucial role in the school's growth and development.",
+  description: "The Old Boys Association (OBA) of Isipathana College, established in 1992, plays a crucial role in the school's growth and development.",
   keywords: "Isipathana College, OBA, Old Boys Association, Sri Lanka, Education, Sports",
   icons: {
     icon: '/Logo.png',

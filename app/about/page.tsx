@@ -30,7 +30,7 @@ export default function AboutPage() {
                 </p>
                 
                 <p>
-                  The Old Boys Association (OBA) was established in 1964, marking the start of a dedicated partnership between the school and its alumni. For over six decades, the OBA has been a vital pillar of support, instrumental in shaping the growth and development of the college.
+                  The Old Boys Association (OBA) was established in 1992, marking the start of a dedicated partnership between the school and its alumni. For over three decades, the OBA has been a vital pillar of support, instrumental in shaping the growth and development of the college.
                 </p>
 
                 <p>
@@ -50,7 +50,7 @@ export default function AboutPage() {
                       <span className="text-gray-700">Renamed to Isipathana Maha Vidyalaya</span>
                     </li>
                     <li className="flex items-start gap-4">
-                      <span className="font-bold text-[var(--primary-blue)] min-w-[60px]">1964</span>
+                      <span className="font-bold text-[var(--primary-blue)] min-w-[60px]">1992</span>
                       <span className="text-gray-700">Formation of the Old Boys Association</span>
                     </li>
                     <li className="flex items-start gap-4">

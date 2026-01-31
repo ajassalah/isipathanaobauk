@@ -65,10 +65,10 @@ export default function Header() {
       ],
     },
     {
-      title: "AGM 2024/2025",
+      title: "AGM 2026",
       href: "/agm",
       submenu: [
-        { title: "Annual Report", href: "/agm/report" },
+        { title: "Annual Report", href: "/agm/reports" },
         { title: "Agenda", href: "/agm/agenda" },
       ]
     },
@@ -233,11 +233,11 @@ export default function Header() {
                   Isipathana College
                 </h3>
                 <p
-                  className={`text-gray-500 font-bold uppercase tracking-[0.2em] mt-2 transition-all duration-300 h-0 overflow-visible ${
+                  className={`text-gray-500 font-bold uppercase tracking-[0.2em] mt-0.5 transition-all duration-300 h-0 overflow-visible ${
                     isScrolled ? "text-[7px]" : "text-[9px]"
                   }`}
                 >
-                  Old Boys' Association
+                  Old Boys' Association UK
                 </p>
               </div>
             </Link>
