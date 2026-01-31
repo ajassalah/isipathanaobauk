@@ -9,7 +9,7 @@ export default function Home() {
 
   const heroSlides = [
     {
-      title: "Isipathana College Old Boys' Association United Kingdom ",
+      title: "Isipathana College Old Boys' Association",
       subtitle: "Strive with Determination",
       description:
         "Building a legacy of excellence through 62 years of dedicated service to education and community development",
@@ -203,15 +203,15 @@ export default function Home() {
               />
             </div>
             <div className="relative h-full container-custom flex items-center justify-center">
-              <div className="w-full text-white text-center">
-                <h1
-                  className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-[#094a24] bg-white/70 backdrop-blur-sm px-8 py-6 inline-block leading-tight animate-slide-up tracking-tighter uppercase italic rounded-sm shadow-xl border border-white/20 text-center"
-                >
-                  {slide.title}
-                </h1>
-                <p className="text-lg md:text-xl text-white mt-8 leading-relaxed max-w-3xl mx-auto animate-fade-in font-bold drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)] text-center">
-                  {slide.description}
-                </p>
+              <div className="w-full text-white text-center flex flex-col items-center">
+                <div className="bg-white/20 backdrop-blur-md px-6 py-8 rounded-sm shadow-2xl animate-slide-up max-w-4xl mx-auto">
+                  <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-[#094a24] leading-tight tracking-tighter uppercase italic text-center mb-6 drop-shadow-sm">
+                    {slide.title}
+                  </h1>
+                  <p className="text-lg md:text-xl text-[#094a24] font-bold leading-relaxed text-center drop-shadow-sm">
+                    {slide.description}
+                  </p>
+                </div>
               </div>
             </div>
           </div>

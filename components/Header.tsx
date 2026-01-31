@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -11,6 +12,7 @@ export default function Header() {
 
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -81,6 +83,13 @@ export default function Header() {
     { title: "Downloads", href: "/downloads" },
     { title: "Contact Us", href: "/contact" },
   ];
+
+  const filteredMenuItems = menuItems.filter(item => {
+    if (item.title === "Home" && pathname === "/") {
+      return false;
+    }
+    return true;
+  });
 
   return (
     <header
@@ -235,7 +244,7 @@ export default function Header() {
 
             {/* Desktop Menu */}
             <ul className="hidden lg:flex items-center gap-2 xl:gap-6">
-              {menuItems.map((item) => (
+              {filteredMenuItems.map((item) => (
                 <li
                   key={item.title}
                   className="relative group"
@@ -328,7 +337,7 @@ export default function Header() {
           {mobileMenuOpen && (
             <div className="xl:hidden absolute top-full left-0 right-0 bg-white shadow-2xl border-t border-gray-100 overflow-y-auto max-h-[calc(100vh-80px)] animate-slide-up">
               <ul className="container-custom py-6 space-y-2">
-                {menuItems.map((item) => (
+                {filteredMenuItems.map((item) => (
                   <li
                     key={item.title}
                     className="border-b border-gray-50 last:border-0 pb-2"
